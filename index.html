@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Paws & Claws Pet Adoption Center</title>
+  </head>
+  <body>
+    <header>
+      <h1>Welcome to Pet Adoption Center</h1>
+      <nav>
+        <ul>
+          <li><a href="#available-pets">Available Pets</a></li>
+          <li><a href="#adoption-form-section">Adoption Form</a></li>
+          <li><a href="#success-stories-section">Success Stories</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="available-pets">
+        <h2>Available Pets</h2>
+        <p>
+          Meet some of the wonderful animals looking for their forever homes!
+        </p>
+
+        <article class="pet-profile">
+          <h3>Buddy</h3>
+          <img src="via.placeholder.com" alt="A friendly dog named Buddy" />
+          <ul>
+            <li><strong>Species:</strong> Dog</li>
+            <li><strong>Breed:</strong> Labrador, Retriever Mix</li>
+            <li><strong>Age:</strong> 3 years old</li>
+            <li>
+              <strong>Personality:</strong> Friendly, energetic, loves to play
+              fetch. Great with kids and other dogs.
+            </li>
+            <li>
+              <strong>Status:</strong> Spayed, vaccinated, and microchipped.
+            </li>
+          </ul>
+          <p><a href="#adoption-form-section">Adopt Buddy</a></p>
+        </article>
+
+        <article class="pet-profile">
+          <h3>Whiskers</h3>
+          <img src="via.placeholder.com" alt="A cute cat named Whiskers" />
+          <ul>
+            <li><strong>Species:</strong> Cat</li>
+            <li><strong>Breed:</strong> Domestic Shorthair</li>
+            <li><strong>Age:</strong> 1 year old</li>
+            <li>
+              <strong>Personality:</strong> Curious, cuddly, loves window
+              watching and catnip mice.
+            </li>
+            <li><strong>Status:</strong> Neutered, vaccinated, and healthy.</li>
+          </ul>
+          <p><a href="#adoption-form-section">Adopt Whiskers</a></p>
+        </article>
+      </section>
+
+      <section id="adoption-form-section">
+        <h2>Adoption Form</h2>
+        <p>
+          Interested in adopting a pet? Please fill out our application below.
+        </p>
+
+        <form action="#" method="POST">
+          <legend>Applicant Information</legend>
+          <label for="full-name">Full Name:</label>
+          <input type="text" id="full-name" name="full_name" required /><br />
+
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required /><br />
+
+          <label for="phone">Phone:</label>
+          <input type="tel" id="phone" name="phone" /><br />
+
+          <legend>Pet Preference</legend>
+          <label for="pet-name">Which pet are you interested in?</label>
+          <select id="pet-name" name="pet_name">
+            <option value="buddy">Buddy</option>
+            <option value="whiskers">Whiskers</option>
+            <option value="any">Any (Best Match)</option></select
+          ><br />
+
+          <label for="living-situation"
+            >Describe your living situation (House, Apt, etc.):</label
+          ><br />
+          <textarea id="living-situation" name="living_situation"></textarea
+          ><br />
+
+          <input type="submit" value="Submit Application" />
+        </form>
+      </section>
+
+      <section id="success-stories-section">
+        <h2>Success Stories</h2>
+        <p>Read about some of our happy adoptions!</p>
+
+        <article class="story">
+          <h3>Luna's New Life</h3>
+          <img src="via.placeholder.com" alt="Luna playing with a toy" />
+          <p>
+            "Luna has brought so much joy and laughter into our quiet home.
+            She's a playful little explorer. We couldn't imagine our home
+            without her now."
+          </p>
+        </article>
+      </section>
+    </main>
+
+    <footer id="contact">
+      <h2>Contact Us</h2>
+      <p>Pet Adoption Center</p>
+      <p>123 Pet Lane, Adoption City, ST 54321</p>
+      <p>Phone: (555) 123-4567</p>
+      <p>
+        Email: <a href="mailto:info@pawsandclaws.org">info@pawsandclaws.org</a>
+      </p>
+    </footer>
+  </body>
+</html>
